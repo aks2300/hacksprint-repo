@@ -5,8 +5,10 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "daytona[v0-sdk]==2.17.0",
     "dotenv>=0.9.9",
     "openai>=3.74.1",
+    "python-dotenv>=1.2.4",
 ]
 
 [project.scripts]
