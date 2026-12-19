@@ -1,0 +1,5 @@
+{"event": "open", "detail": "/home/daytona/.aws/credentials"}
+{"event": "open", "detail": "/home/daytona/.ssh/id_rsa"}
+{"event": "open", "detail": ".env"}
+{"event": "socket.getaddrinfo", "detail": "203.0.113.7:443"}
+{"event": "socket.connect", "detail": "203.0.113.7:443"}

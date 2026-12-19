@@ -7,13 +7,14 @@ requires-python = ">=3.14"
 dependencies = [
     "daytona[v0-sdk]==2.17.0",
     "dotenv>=0.9.9",
+    "fastapi>=0.168.3",
+    "httpx>=0.29.0",
     "openai>=3.74.1",
-<<<<<<< HEAD
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
     "requests>=2.34.2",
     "streamlit>=1.68.0",
-=======
-    "python-dotenv>=1.2.4",
->>>>>>> daaeaa4a133ec0efe1f51b0b67382160a52f78f0
+    "uvicorn>=0.58.0",
 ]
 
 [project.scripts]
