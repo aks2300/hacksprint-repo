@@ -1,0 +1,3 @@
+openai
+python-dotenv
+daytona[v0-sdk]
